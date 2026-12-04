@@ -5,7 +5,7 @@
 </p><p align="center">
   A modern web-based platform designed to simplify government services, improve village administration, and provide citizens with easy access to essential Tehsil services.
 </p>---
- 
+  
 📌 Project Overview 
 
 Smart Tehsil Citizen Service & Village Management System is a digital platform developed to modernize traditional Tehsil administration and village management.
