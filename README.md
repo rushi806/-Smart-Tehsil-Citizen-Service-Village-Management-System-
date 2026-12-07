@@ -1,5 +1,4 @@
 🏛️ Smart Tehsil – Citizen Service & Village Management System
-
 <p align="center">
   <strong>A Digital Initiative for Smart Governance and Citizen Services</strong>
 </p><p align="center">
