@@ -15,7 +15,7 @@ It provides a user-friendly interface where citizens can access services, submit
  
 🎯 Objectives
 
-- Digitize traditional Tehsil services. 
+- Digitize traditional Tehsil services.  
 - Provide citizens with online government services.
 - Improve transparency and administrative efficiency.
 - Simplify village-level management.
