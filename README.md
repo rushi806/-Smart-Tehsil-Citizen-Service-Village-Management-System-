@@ -13,7 +13,7 @@ The system aims to reduce paperwork, improve transparency, save time, and make g
   
 It provides a user-friendly interface where citizens can access services, submit applications, track requests, and communicate with the administration.
  
-🎯 Objectives
+🎯 Objectives.  
 
 - Digitize traditional Tehsil services.  
 - Provide citizens with online government services.
